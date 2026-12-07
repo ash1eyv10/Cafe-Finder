@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css" />
+        <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    </head>
+
+    <body>
+        <aside class="sidebar">
+            <header>
+                <h1 class="title">El Amor De Cafe</h1>
+                <p>Search for cafes around you!</p>
+            </header>
+
+            <div>
+                <input id="addressInput" type="text" placeholder="Enter address">
+                <button id="searchBtn">Explore</button>
+            </div>
+            <div>
+                <button id="locateBtn">My Location</button>
+            </div>
+
+            <p id="statusMessage"></p>
+            <div id="cafeResults"></div>
+        </aside>
+
+        <div id="map"></div>
+
+        <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+        <script src="app.js"></script>
+    </body>
+</html>

@@ -1,0 +1,54 @@
+body {
+    background-color: #f7ebd9;
+    color: #382200;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+}
+
+input {
+    padding: 12px;
+    border-radius: 10px;
+    accent-color: #5f4532
+}
+
+button {
+    padding: 12px;
+    border-radius: 10px;
+    accent-color: #5f4532
+}
+
+#map {
+    width: 100vw;
+    height: 100vh;
+    z-index: 1;
+}
+
+.sidebar {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 1000;
+    width: 360px;
+    max-width: calc(100vh - 40px);
+    overflow-y: auto;
+    background-color: #f7ebd9;
+    background-image: url(images/lace_4x.png);
+    background-size: 600px;
+    background-position: top-right;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    padding: 20px;
+    border: 3px dashed #d6c3a5;
+    outline: 1px solid #f1e2cb; outline-offset: -8px;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(62, 39, 35, 0.15);
+}
+
+#locateBtn {
+    margin-top: 9px;
+}
+
+.cafe-card {
+    
+}
